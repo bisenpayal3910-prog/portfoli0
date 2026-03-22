@@ -152,13 +152,17 @@ section {
 }
 
 .skill-box span {
-    background: #67b5d6;
-    color: black;
+    background: rgba(255,255,255,0.05);
+    font-size: 20px;
+    font: weight 200px;;
+    color: white;
+     transition: 0.3s;
     padding: 5px 8px;
     border-radius: 20px;
 }
 .skill-box span:hover{
-    background-color: #dfecf2;
+      background: rgba(45, 191, 253, 0.025);
+    color: #dfecf2;
    transform: scale(1);
 }
 .content {
